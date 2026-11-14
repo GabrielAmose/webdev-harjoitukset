@@ -1,0 +1,10 @@
+{
+    "sanat" : {
+        "hello" : "hei",
+        "computer" : "tietokone",
+        "world" : "maailma",
+        "school" : "koulu",
+        "phone" : "puhelin",
+        "code" : "koodi"
+    }
+}

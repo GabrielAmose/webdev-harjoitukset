@@ -72,3 +72,18 @@ Tehdyt tehtävät:
 - Tehtävä 11: (kesken)
 
 **Yhteensä 26 p**
+
+---
+
+### Python flask server
+
+[Linkki Python flask server kansiooni users.metropolia.fi-palvelussa]()
+
+Tehdyt tehtävät:
+
+- Tehtävä 1: 4 p
+- Tehtävä 2: 10 p
+- Tehtävä 3: (kesken)
+
+
+**Yhteensä 14 p**
