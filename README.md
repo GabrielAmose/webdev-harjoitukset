@@ -77,7 +77,7 @@ Tehdyt tehtävät:
 
 ### Python flask server
 
-[Linkki Python flask server kansiooni users.metropolia.fi-palvelussa]()
+[Linkki Python flask server kansiooni users.metropolia.fi-palvelussa](https://users.metropolia.fi/~gabrieam/JS-Moduulit/Python-flask-server/)
 
 Tehdyt tehtävät:
 
