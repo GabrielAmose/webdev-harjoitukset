@@ -83,7 +83,7 @@ Tehdyt tehtävät:
 
 - Tehtävä 1: 4 p
 - Tehtävä 2: 10 p
-- Tehtävä 3: (kesken)
+- Tehtävä 3: 6 p
 
 
-**Yhteensä 14 p**
+**Yhteensä 20 p**
