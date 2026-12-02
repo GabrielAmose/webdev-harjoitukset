@@ -88,6 +88,8 @@ Tehdyt tehtävät:
 
 **Yhteensä 20 p**
 
+---
+
 ### Moduuli 5
 
 [Linkki Python flask server kansiooni users.metropolia.fi-palvelussa](https://users.metropolia.fi/~gabrieam/JS-Moduulit/Moduuli%205/)
