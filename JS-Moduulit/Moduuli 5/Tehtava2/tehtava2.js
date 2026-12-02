@@ -1,0 +1,19 @@
+"use strict";
+// When the form is submitted...
+const tvForm = document.querySelector("#show");
+tvForm.addEventListener("submit", async function (evt) {
+  // ... prevent the default action.
+  evt.preventDefault();
+    // get value of input element
+  const value = document.querySelector("#query").value;
+
+  try {
+    // error handling: try/catch/finally
+    const response = await fetch(`https://api.tvmaze.com/search/shows?q=${value}`); // starting data download, fetch returns a promise which contains an object of type 'response'
+    const jsonData = await response.json(); // retrieving the data retrieved from the response object using the json() function
+    console.log(jsonData); // log the result to the console
+    } 
+  catch (error) {
+    console.log(error.message);
+  }
+});
